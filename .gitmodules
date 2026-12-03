@@ -1,0 +1,3 @@
+[submodule "faceattend-ai"]
+	path = faceattend-ai
+	url = https://github.com/novonitxxh/FaceAttendAI.git
