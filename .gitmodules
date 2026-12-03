@@ -1,3 +1,6 @@
 [submodule "faceattend-ai"]
 	path = faceattend-ai
 	url = https://github.com/novonitxxh/FaceAttendAI.git
+[submodule "joke-fetcher-api"]
+	path = joke-fetcher-api
+	url = https://github.com/novonitxxh/joke-fetcher-api.git
